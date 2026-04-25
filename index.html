@@ -1,1 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Powerteam Roofing - Building the Future Together</title>
+    <style>
+        /* --- 1. Global Styles & Color Palette (Derived from Logo) --- */
+        :root {
+            --color-primary-dark: #2a345c; /* Dark Blue/Charcoal from Logo Gear */
+            --color-secondary-gold: #d4b158; /* Gold/Yellow from Logo Bar */
+            --color-text-dark: #333;
+            --color-text-light: #f4f4f4;
+            --color-accent-bg: #1a2138; /* Slightly darker background for sections */
+        }
 
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: var(--color-text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        /* --- 2. Header & Hero Section (Poster Inspiration) --- */
+        .hero {
+            background-color: var(--color-primary-dark);
+            color: var(--color-text-light);
+            padding: 80px 0;
+            text-align: center;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://via.placeholder.com/1600x600/2a345c/ffffff?text=Powerteam+Grand+Opening+Event'); /* Placeholder for the event poster image */
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .hero p {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+            color: #ccc;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--color-secondary-gold);
+            color: var(--color-primary-dark);
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #c09c4a; /* Slightly darker gold on hover */
+        }
+
+        /* --- 3. Logo / Branding Bar (Inspired by Gear) --- */
+        .branding-bar {
+            background-color: #3c2816; /* Dark Brown/Reddish color for the bar */
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 5px solid var(--color-secondary-gold);
+        }
+        .logo-text {
+            font-size: 3em;
+            font-weight: 900;
+            color: #ffffff;
+            letter-spacing: 3px;
+        }
+        .logo-subtext {
+            display: block;
+            font-size: 0.8em;
+            margin-top: 5px;
+            color: #ccc;
+        }
+
+        /* --- 4. ACTD Framework Section --- */
+        #actd-framework {
+            background-color: #f9f9f9;
+            padding: 60px 0;
+            text-align: center;
+        }
+        #actd-framework h2 {
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            color: var(--color-primary-dark);
+        }
+        .actd-grid {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .actd-column {
+            flex: 1;
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border-top: 4px solid; /* For color coding */
+        }
+        .actd-column h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+        .actd-column ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+        .actd-column li {
+            margin-bottom: 8px;
+           padding-left: 15px;
+            position: relative;
+        }
+        .actd-column li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--color-primary-dark);
+        }
+
+        /* Color Coding based on ACTD Acronyms */
+        .color-A { border-top-color: #e74c3c; } /* Red/Orange */
+        .color-T { border-top-color: #3498db; } /* Blue */
+        .color-C { border-top-color: #2ecc71; } /* Green */
+        .color-D { border-top-color: #f39c12; } /* Amber/Orange */
+
+        /* --- 5. Footer/Footer CTA --- */
+        .footer-cta {
+            background-color: var(--color-primary-dark);
+            color: var(--color-text-light);
+            text-align: center;
+            padding: 40px 0;
+        }
+        .footer-cta h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        /* --- Responsiveness --- */
+        @media (max-width: 900px) {
+            .actd-grid {
+                flex-direction: column;
+            }
+            .actd-column {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER/HERO SECTION (Inspired by Event Posters) -->
+    <header class="hero">
+        <div class="container">
+            <h1>Powerteam Roofing</h1>
+            <p>Building the Future of Roofing—A Complete Ecosystem for Growth.</p>
+            <a href="#actd-framework" class="cta-button">EXPLORE THE SYSTEM</a>
+        </div>
+    </header>
+
+    <!-- LOGO BRANDING BAR (Inspired by Logo Gear) -->
+    <div class="branding-bar">
+        <div class="logo-text">POWERTEAM</div>
+        <span class="logo-subtext">The System for Growth. The Platform for Profit.</span>
+    </div>
+
+    <!-- ACTD FRAMEWORK SECTION -->
+    <section id="actd-framework">
+        <div class="container">
+            <h2>ACTD: The Roofing Powerteam Ecosystem</h2>
+            <p style="text-align: center; margin-bottom: 40px; font-size: 1.1em;">A one-page visual of the processes needed to build, scale, and capture value in the modern roofing business.</p>
+            
+            <div class="actd-grid">
+                
+                <!-- A: Admin / Authority / Architecture -->
+                <div class="actd-column color-A">
+                    <h3 style="color: #e74c3c;">A: Admin / Authority / Architecture</h3>
+                    <ul>
+                        <li>Administration and coordination</li>
+                        <li>Management, HR, finance, and executive leverage</li>
+                        <li>Vision support and CEO/President role support</li>
+                        <li>Creates structure, clarity, and accountability</li>
+                    </ul>
+                </div>
+
+                <!-- T: Technology -->
+                <div class="actd-column color-T">
+                    <h3 style="color: #3498db;">T: Technology</h3>
+                    <ul>
+                        <li>Systems, CRM, workflows, and automation</li>
+                        <li>AI leverage, software, and process improvement</li>
+                        <li>Removes bottlenecks and speeds follow-through</li>
+                        <li>Creates operational leverage beyond headcount</li>
+                    </ul>
+                </div>
+
+                <!-- C: Commerce -->
+                <div class="actd-column color-C">
+                    <h3 style="color: #2ecc71;">C: Commerce</h3>
+                    <ul>
+                        <li>Marketing, sales, inside sales, and business development</li>
+                        <li>Referrals, virality, and network effects</li>
+                        <li>Sales contractors and growth partners</li>
+                        <li>Creates demand, revenue movement, and market pull</li>
+                    </ul>
+                </div>
+
+                <!-- D: Delivery / Distribution -->
+                <div class="actd-column color-D">
+                   <h3 style="color: #f39c12;">D: Delivery / Distribution</h3>
+                    <ul>
+                        <li>Roofing execution, project fulfillment, and field operations</li>
+                        <li>Supplier delivery, material distribution, and logistics</li>
+                        <li>Distribution can also mean access to market and contracts</li>
+                        <li>Creates service quality, completion, and commercial reach</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER CTA (Reiterating the value proposition) -->
+    <footer class="footer-cta">
+        <div class="container">
+            <h2>Use ACTD to identify which functions are overbuilt, underbuilt, or missing in the roofing business - then decide what should be hired, partnered, automated, or supported through the Powerteam ecosystem.</h2>
+            <a href="#actd-framework" class="cta-button" style="background-color: var(--color-text-light); color: var(--color-primary-dark);">Understand How to Deploy</a>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+          
